@@ -138,12 +138,12 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                 $mail->isSMTP();
                 $mail->Host       = 'smtp.gmail.com';
                 $mail->SMTPAuth   = true;
-                $mail->Username   = 'kmonger859@gmail.com';
-                $mail->Password   = 'yihv tktr zgrq xysi';
+                $mail->Username   = 'USERNAMEHRE';
+                $mail->Password   = 'PASSWORDHERE';
                 $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
                 $mail->Port       = 587;
 
-                $mail->setFrom('kmonger859@gmail.com', 'CLASS CONNECT');
+                $mail->setFrom('EMAILHERE', 'CLASS CONNECT');
                 $mail->addAddress($email);
 
                 $mail->isHTML(true);
