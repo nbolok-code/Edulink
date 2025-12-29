@@ -47,3 +47,4 @@ Open phpMyAdmin: http://localhost/phpmyadmin
 Import your database if you have a .sql file
 
 Update config.php with your database credentials
+ 
